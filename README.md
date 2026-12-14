@@ -1,8 +1,7 @@
 # Minimum-jerk guidance: lunar paper reproduction and Earth landing
 
-Python implementation of the attitude-constrained minimum-jerk explicit guidance of
-Padhi, Banerjee, Sai Kumar & Parvathi (J. Astronaut. Sci. 71:20, 2024), plus an
-extension to a spacecraft landing on **Earth** with:
+Recreation of the attitude-constrained minimum-jerk explicit guidance of
+Padhi, Banerjee, Sai Kumar & Parvathi (J. Astronaut. Sci. 71:20, 2024), 
 
 * US Standard Atmosphere 1976, wind with a boundary-layer profile
 * full aerodynamics of a blunt capsule (axial + normal / cross-flow force vs Mach, α)
