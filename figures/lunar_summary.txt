@@ -1,0 +1,43 @@
+=== Nominal run ===
+  Phase 1: duration  171.1 s  end pos [4.0000e-03 0.0000e+00 9.9985e+01]  end vel [ 0.0037  0.     -0.0137]  β_end  90.00°
+  Phase 2: duration   62.5 s  end pos [-0.     0.    19.987]  end vel [-0.      0.     -0.0114]  β_end  90.00°
+  Phase 3: duration   36.9 s  end pos [ 0.     0.    -0.013]  end vel [ 0.      0.     -0.0114]  β_end  90.00°
+  propellant used: 90.89 kg
+
+=== Monte Carlo (15 runs, Table 1 dispersions, random re-target ±100 m) ===
+  run  1: z0=  7103 x0=  -9000  touchdown pos err=0.000 m vz=-0.011 m/s  propellant=96.8 kg
+  run  2: z0=  5019 x0= -10288  touchdown pos err=0.002 m vz=-0.011 m/s  propellant=93.5 kg
+  run  3: z0=  6450 x0= -10639  touchdown pos err=0.001 m vz=-0.011 m/s  propellant=93.6 kg
+  run  4: z0=  4047 x0=  -9513  touchdown pos err=0.002 m vz=-0.011 m/s  propellant=90.7 kg
+  run  5: z0=  6039 x0= -10430  touchdown pos err=0.001 m vz=-0.011 m/s  propellant=94.9 kg
+  run  6: z0=  4237 x0= -10055  touchdown pos err=0.002 m vz=-0.011 m/s  propellant=91.9 kg
+  run  7: z0=  6706 x0=  -9080  touchdown pos err=0.003 m vz=-0.011 m/s  propellant=99.1 kg
+  run  8: z0=  7496 x0=  -8813  touchdown pos err=0.001 m vz=-0.011 m/s  propellant=99.4 kg
+  run  9: z0=  6209 x0= -10730  touchdown pos err=0.000 m vz=-0.011 m/s  propellant=95.1 kg
+  run 10: z0=  5871 x0= -11348  touchdown pos err=0.004 m vz=-0.011 m/s  propellant=99.2 kg
+  run 11: z0=  5713 x0=  -7631  touchdown pos err=0.000 m vz=-0.011 m/s  propellant=89.1 kg
+  run 12: z0=  4604 x0=  -8439  touchdown pos err=0.000 m vz=-0.011 m/s  propellant=88.0 kg
+  run 13: z0=  7172 x0= -11443  touchdown pos err=0.001 m vz=-0.011 m/s  propellant=99.7 kg
+  run 14: z0=  5360 x0=  -7708  touchdown pos err=0.001 m vz=-0.011 m/s  propellant=90.3 kg
+  run 15: z0=  5707 x0=  -8529  touchdown pos err=0.002 m vz=-0.011 m/s  propellant=93.9 kg
+
+=== Path perturbation robustness (Sec. 7.2) ===
+  case 1: perturbations at t=[41.4 86.  99.6] s -> end of Phase I pos err=0.015 m  vel err=0.0138 m/s β_f=90.00°
+  case 2: perturbations at t=[21.5 34.3 58.2] s -> end of Phase I pos err=0.015 m  vel err=0.0134 m/s β_f=90.00°
+  case 3: perturbations at t=[ 17.2  47.6 113.5] s -> end of Phase I pos err=0.016 m  vel err=0.0141 m/s β_f=90.00°
+  case 4: perturbations at t=[ 35.7  95.5 107.7] s -> end of Phase I pos err=0.016 m  vel err=0.0146 m/s β_f=90.00°
+  case 5: perturbations at t=[25.6 62.9 84. ] s -> end of Phase I pos err=0.019 m  vel err=0.0171 m/s β_f=90.00°
+
+=== Altitude-excursion prevention (Sec. 7.3) ===
+  case 1: min altitude without correction    73.5 m -> with correction  100.0 m   (target 100 m; final err 0.017 m, peak thrust 1395 N)
+  case 2: min altitude without correction    23.0 m -> with correction  100.0 m   (target 100 m; final err 0.020 m, peak thrust 1440 N)
+  case 3: min altitude without correction    58.7 m -> with correction  100.0 m   (target 100 m; final err 0.019 m, peak thrust 1442 N)
+  case 4: min altitude without correction   -35.6 m -> with correction   98.7 m   (target 100 m; final err 0.012 m, peak thrust 1452 N)
+  case 5: min altitude without correction  -139.2 m -> with correction   90.1 m   (target 100 m; final err 0.012 m, peak thrust 1425 N)
+
+=== Comparison with Apollo polynomial & CTVG (Sec. 7.4) ===
+  minimum jerk                    : initial commanded thrust  1198.9 N (hand-over 1200 N), β_f(I)= 90.00°, final err 0.012 m
+  2nd-order polynomial (Apollo)   : initial commanded thrust   771.8 N (hand-over 1200 N), β_f(I)= 90.00°, final err 0.010 m
+  CTVG                            : initial commanded thrust  1132.4 N (hand-over 1200 N), β_f(I)= 96.75°, final err 0.004 m
+
+wall time 148 s

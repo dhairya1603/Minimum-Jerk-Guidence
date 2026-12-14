@@ -1,0 +1,38 @@
+=== 1. Nominal Earth mission ===
+  Phase 1:  58.8 s, throttle 0.31-0.80, max q   8735 Pa, max Mach 0.48, CT range 0.55-99.00
+  Phase 2:  25.9 s, throttle 0.48-0.52, max q     19 Pa, max Mach 0.02, CT range 99.00-99.00
+  Phase 3:  15.1 s, throttle 0.46-0.48, max q      3 Pa, max Mach 0.01, CT range 99.00-99.00
+  touchdown: pos err 0.000 m, vz -0.042 m/s, vh 0.000 m/s, tilt 0.00 deg, propellant 4227 kg of 5400 kg, Γ0(I)=16.54
+
+=== 2. Retro-propulsion plume / drag interaction ===
+  peripheral: aero force at ignition  113.2 kN, aero impulse in Phase I    3959 kN·s, thrust impulse    6227 kN·s, propellant 2525 kg
+  central   : aero force at ignition    0.9 kN, aero impulse in Phase I      17 kN·s, thrust impulse    7785 kN·s, propellant 2984 kg
+
+=== 3. Ablation: which Earth model terms matter (10 m/s wind) ===
+  -- peripheral nozzles --
+  case                                 td err   |v| td   prop tgo drift  sat %  jerk rms  max slew
+  full Earth model (proposed)            0.00     0.04   4336      5.36    0.0     0.531      9.5°/s  OK
+  plume-blind aero model              5185.61    96.64   5401 36021545.31   64.1     5.027     20.0°/s  FAILED
+  no aero model (lunar law as is)        0.00     0.04   4894     21.03    0.0     0.260      6.7°/s  OK
+  spherical gravity onboard              0.00     0.07   4317      5.32    0.0     0.535      9.5°/s  OK
+  IMU acceleration state              8580.49    96.60   5403 13648435.39   95.7     6.011     20.0°/s  FAILED
+  -- central nozzles --
+  case                                 td err   |v| td   prop tgo drift  sat %  jerk rms  max slew
+  full Earth model (proposed)            0.00     0.04   4630      0.60    0.0     0.385      7.0°/s  OK
+  plume-blind aero model              5958.62    69.77   5405     23.91   53.5    10.472     20.0°/s  FAILED
+  no aero model (lunar law as is)        0.00     0.04   4630      0.60    0.0     0.384      7.1°/s  OK
+  spherical gravity onboard              0.00     0.07   4615      0.62    0.0     0.387      7.0°/s  OK
+  IMU acceleration state                 0.00     0.04   4634      0.53    0.0     0.382      7.0°/s  OK
+
+=== 4. Oblateness & rotation vs pad latitude (Phase I, end-of-phase error) ===
+   lat |g_eff| J4 [m/s2]  |g| sph-J2 [mm/s2]  J2-J4 [mm/s2] | td err J2 drift J2 | td err sph drift sph
+     0           9.78031               15.91          0.048 |     0.144     2.98 |      0.169      2.93
+    28           9.79206               14.30          0.067 |     0.144     2.98 |      0.153      2.97
+    52           9.81249               20.75          0.077 |     0.144     2.98 |      0.130      3.03
+    75           9.82875               30.06          0.154 |     0.145     2.98 |      0.117      3.08
+
+=== 5. Altitude-excursion prevention ===
+  excursion correction OFF: min altitude    85.3 m (target 100 m), end err 0.116 m, peak thrust 181 kN
+  excursion correction ON : min altitude    99.7 m (target 100 m), end err 0.344 m, peak thrust 184 kN
+
+wall time 129 s

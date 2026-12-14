@@ -1,0 +1,45 @@
+
+=== 6. Monte Carlo (40 runs) ===
+  run  1: td err  0.006 m  vz -0.120  vh 0.004 m/s  tilt  0.05°  prop  4592 kg  sat  0.0%  
+  run  2: td err  0.020 m  vz +0.001  vh 0.006 m/s  tilt  0.06°  prop  4464 kg  sat  0.0%  
+  run  3: td err  0.036 m  vz -0.130  vh 0.012 m/s  tilt  0.23°  prop  4562 kg  sat  0.0%  
+  run  4: td err  0.014 m  vz -0.041  vh 0.002 m/s  tilt  0.12°  prop  4747 kg  sat  0.0%  
+  run  5: td err  0.006 m  vz -0.031  vh 0.005 m/s  tilt  0.14°  prop  4337 kg  sat  0.0%  
+  run  6: td err  0.024 m  vz -0.159  vh 0.005 m/s  tilt  0.06°  prop  4345 kg  sat  0.0%  
+  run  7: td err  0.012 m  vz -0.135  vh 0.006 m/s  tilt  0.10°  prop  4314 kg  sat  0.0%  
+  run  8: td err  0.020 m  vz -0.266  vh 0.011 m/s  tilt  0.20°  prop  4830 kg  sat  1.6%  
+  run  9: td err  0.024 m  vz -0.223  vh 0.006 m/s  tilt  0.30°  prop  4433 kg  sat  0.0%  
+  run 10: td err  0.017 m  vz -0.058  vh 0.007 m/s  tilt  0.13°  prop  4240 kg  sat 19.4%  
+  run 11: td err  0.005 m  vz -0.013  vh 0.006 m/s  tilt  0.10°  prop  4473 kg  sat  0.0%  
+  run 12: td err  0.024 m  vz -0.017  vh 0.005 m/s  tilt  0.09°  prop  4286 kg  sat  1.9%  
+  run 13: td err  0.010 m  vz -0.199  vh 0.000 m/s  tilt  0.14°  prop  4483 kg  sat  0.0%  
+  run 14: td err  0.005 m  vz -0.183  vh 0.009 m/s  tilt  0.35°  prop  4396 kg  sat  0.0%  
+  run 15: td err  0.012 m  vz -0.109  vh 0.009 m/s  tilt  0.17°  prop  4147 kg  sat  9.3%  
+  run 16: td err  0.017 m  vz -0.313  vh 0.012 m/s  tilt  0.17°  prop  4454 kg  sat  0.0%  
+  run 17: td err  0.008 m  vz -0.167  vh 0.009 m/s  tilt  0.21°  prop  4225 kg  sat  8.7%  
+  run 18: td err  0.016 m  vz -0.015  vh 0.001 m/s  tilt  0.06°  prop  4247 kg  sat  0.0%  
+  run 19: td err  0.009 m  vz -0.053  vh 0.007 m/s  tilt  0.28°  prop  4623 kg  sat  3.4%  
+  run 20: td err  0.021 m  vz -0.190  vh 0.006 m/s  tilt  0.06°  prop  4619 kg  sat  0.4%  
+  run 21: td err  0.028 m  vz -0.165  vh 0.002 m/s  tilt  0.21°  prop  4841 kg  sat  0.0%  
+  run 22: td err  0.019 m  vz -0.019  vh 0.008 m/s  tilt  0.18°  prop  4164 kg  sat  0.0%  
+  run 23: td err  0.388 m  vz -0.266  vh 0.076 m/s  tilt  0.20°  prop  3454 kg  sat  8.7%  
+  run 24: td err  0.007 m  vz -0.113  vh 0.009 m/s  tilt  0.08°  prop  4321 kg  sat  0.0%  
+  run 25: td err  0.016 m  vz -0.080  vh 0.002 m/s  tilt  0.12°  prop  4838 kg  sat  0.0%  
+  run 26: td err  0.056 m  vz -0.342  vh 0.009 m/s  tilt  0.14°  prop  3332 kg  sat  6.3%  
+  run 27: td err  0.017 m  vz -0.015  vh 0.002 m/s  tilt  0.22°  prop  4530 kg  sat  2.1%  
+  run 28: td err  0.016 m  vz -0.133  vh 0.009 m/s  tilt  0.17°  prop  4367 kg  sat 13.5%  
+  run 29: td err  0.034 m  vz -0.181  vh 0.008 m/s  tilt  0.12°  prop  4417 kg  sat  0.0%  
+  run 30: td err  0.010 m  vz -0.218  vh 0.005 m/s  tilt  0.10°  prop  4084 kg  sat  1.0%  
+  run 31: td err  0.021 m  vz -0.022  vh 0.008 m/s  tilt  0.04°  prop  4386 kg  sat  1.9%  
+  run 32: td err  0.013 m  vz -0.036  vh 0.011 m/s  tilt  0.24°  prop  4144 kg  sat  0.0%  
+  run 33: td err  0.013 m  vz -0.034  vh 0.004 m/s  tilt  0.15°  prop  5108 kg  sat  0.0%  
+  run 34: td err  0.031 m  vz -0.144  vh 0.006 m/s  tilt  0.05°  prop  4222 kg  sat  0.0%  
+  run 35: td err  0.041 m  vz -0.114  vh 0.007 m/s  tilt  0.26°  prop  4528 kg  sat  0.8%  
+  run 36: td err  0.030 m  vz -0.017  vh 0.006 m/s  tilt  0.26°  prop  4668 kg  sat  6.5%  
+  run 37: td err  0.003 m  vz -0.003  vh 0.010 m/s  tilt  0.40°  prop  4381 kg  sat  0.0%  
+  run 38: td err  0.025 m  vz -0.060  vh 0.009 m/s  tilt  0.15°  prop  4366 kg  sat  0.0%  
+  run 39: td err  0.021 m  vz -0.217  vh 0.008 m/s  tilt  0.05°  prop  4243 kg  sat  3.5%  
+  run 40: td err  0.008 m  vz -0.008  vh 0.001 m/s  tilt  0.14°  prop  3910 kg  sat  6.1%  
+  -> touchdown error: mean 0.028 m, max 0.388 m; |vz| max 0.342 m/s; propellant mean 4378 kg, max 5108 kg (capacity 5400 kg)
+
+wall time 187 s
